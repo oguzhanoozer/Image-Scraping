@@ -172,19 +172,19 @@ const ScraperModal: React.FC<ScraperModalProps> = ({ isOpen, onClose, onSuccess 
 
                         <button
                             type="submit"
-                            className="flex-1 px-6 py-4 rounded-xl bg-primary text-on-primary-container font-bold font-label text-[10px] uppercase tracking-widest hover:brightness-110 transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                            className="flex-1 px-6 py-4 rounded-xl bg-primary text-on-primary font-bold text-base tracking-tight hover:brightness-110 transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-lift"
                             disabled={loading}
                         >
                             {loading ? (
                                 <>
-                                    <span className="material-symbols-outlined text-sm animate-spin">
+                                    <span className="material-symbols-outlined text-lg animate-spin">
                                         autorenew
                                     </span>
-                                    Starting...
+                                    Starting…
                                 </>
                             ) : (
                                 <>
-                                    <span className="material-symbols-outlined text-sm">play_arrow</span>
+                                    <span className="material-symbols-outlined text-lg">play_arrow</span>
                                     Start Scraping
                                 </>
                             )}
